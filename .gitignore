@@ -1,2 +1,6 @@
 .vscode.vscode/
 *.exe
+<<<<<<< HEAD
+=======
+.vscode/
+>>>>>>> 14b61db (first commit)
